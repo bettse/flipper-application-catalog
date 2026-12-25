@@ -2,11 +2,11 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/bettse/seader.git
-    commit_sha: 896f1125114e7c82ddaf90c23a7b4f54ad359233
-short_description: "Allows for reading credential from HID iClass, iClass SE, Desfire EV1/EV2, and Seos"
+    commit_sha: 4bd1348edde516cc648fb10022bc57d39c6330f2
+short_description: "Allows for reading credential from HID iClass, iClass SE, Desfire EV1/EV2, Seos, and UHF"
 description: |
-  Allows for reading credential from HID iClass, iClass SE, MFC SE, Desfire EV1/EV2, and Seos. Credentials can be saved in an agnostic format, or as various Flipper formats (Prox, MFC, iClass, iClass SR), depending on the original type.
-  Requires addon: UART to mini-SIM adapter and HID SAM. 
+  Allows for reading credential from HID iClass, iClass SE, MFC SE, Desfire EV1/EV2, Seos, and UHF (Monza 4QT). Credentials can be saved in an agnostic format, or as various Flipper formats (Prox, MFC, iClass, iClass SR), depending on the original type.
+  Requires addon: UART to mini-SIM adapter and HID SAM. UHF also needs a board with an M100 module and a SAM that holds the UHF keys.
   See full readme for wiring and more information: https://github.com/bettse/seader/blob/main/readme.md
 changelog: "@.catalog/changelog.md"
 id: "seader"
@@ -14,3 +14,6 @@ screenshots:
   - .catalog/screenshots/menu.png
   - .catalog/screenshots/pacs.png
   - .catalog/screenshots/save_menu.png
+  - .catalog/screenshots/parse.png
+  - .catalog/screenshots/uhf_menu.png
+  - .catalog/screenshots/uhf_scan.png
